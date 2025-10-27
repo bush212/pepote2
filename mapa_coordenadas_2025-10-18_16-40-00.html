@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_38fc5ae4a91be535965687d258e3fca9 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet-minimap/3.6.1/Control.MiniMap.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet-minimap/3.6.1/Control.MiniMap.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_38fc5ae4a91be535965687d258e3fca9" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_38fc5ae4a91be535965687d258e3fca9 = L.map(
+                "map_38fc5ae4a91be535965687d258e3fca9",
+                {
+                    center: [-33.55, -70.65],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_a1397f90206a01c549c38225d3f3900b = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_a1397f90206a01c549c38225d3f3900b.addTo(map_38fc5ae4a91be535965687d258e3fca9);
+        
+    
+            var tile_layer_ad352f1f7281193391bd8b74b29178f3 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "OpenStreetMap",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_ad352f1f7281193391bd8b74b29178f3.addTo(map_38fc5ae4a91be535965687d258e3fca9);
+        
+    
+            var feature_group_1703e7ac92389b72248ad8ecf90ad2e7 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98 = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_990a1aabc97609aa3ef7a9ea9887e737 = L.circleMarker(
+                [-33.5414574, -70.627708],
+                {"bubblingMouseEvents": true, "color": "#3498db", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3498db", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var marker_b7922b0f2eec6afdf50314675a243697 = L.marker(
+                [-33.5414574, -70.627708],
+                {
+}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var div_icon_8be3f1b2b35918f4dd1d1e9fb3f17f7f = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#3498db;color:white;border-radius:12px;padding:2px 6px;font-size:11px;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25);\u0027\u003eT\u003c/div\u003e",
+  "iconSize": [22, 22],
+  "iconAnchor": [11, 11],
+  "className": "empty",
+});
+        
+    
+            marker_b7922b0f2eec6afdf50314675a243697.bindTooltip(
+                `<div>
+                     Arica 6802 | Comuna: LA GRANJA
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b7922b0f2eec6afdf50314675a243697.setIcon(div_icon_8be3f1b2b35918f4dd1d1e9fb3f17f7f);
+            
+    
+            var circle_marker_fb80b870976fdc867a2322f077b30ba9 = L.circleMarker(
+                [-33.5855018, -70.5739023],
+                {"bubblingMouseEvents": true, "color": "#3498db", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3498db", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var marker_043f4077e59ed2d2136b402f8d8e7816 = L.marker(
+                [-33.5855018, -70.5739023],
+                {
+}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var div_icon_109b0cc4ce825b6be5fddec9d96adc46 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#3498db;color:white;border-radius:12px;padding:2px 6px;font-size:11px;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25);\u0027\u003eT\u003c/div\u003e",
+  "iconSize": [22, 22],
+  "iconAnchor": [11, 11],
+  "className": "empty",
+});
+        
+    
+            marker_043f4077e59ed2d2136b402f8d8e7816.bindTooltip(
+                `<div>
+                     ESTRELLA POLAR 564 | Comuna: PUENTE ALTO    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_043f4077e59ed2d2136b402f8d8e7816.setIcon(div_icon_109b0cc4ce825b6be5fddec9d96adc46);
+            
+    
+            var circle_marker_381de1dfd6b8ad4a9121b48693a315b8 = L.circleMarker(
+                [-33.581534, -70.577908],
+                {"bubblingMouseEvents": true, "color": "#3498db", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3498db", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var marker_9796210eb0134b83ee0835e959e5283a = L.marker(
+                [-33.581534, -70.577908],
+                {
+}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var div_icon_5f57d47e2c5a70ffc9e12d5fc964219e = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#3498db;color:white;border-radius:12px;padding:2px 6px;font-size:11px;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25);\u0027\u003eT\u003c/div\u003e",
+  "iconSize": [22, 22],
+  "iconAnchor": [11, 11],
+  "className": "empty",
+});
+        
+    
+            marker_9796210eb0134b83ee0835e959e5283a.bindTooltip(
+                `<div>
+                     Pasaje rio Quillen 01434 | Comuna: Puente Alto
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9796210eb0134b83ee0835e959e5283a.setIcon(div_icon_5f57d47e2c5a70ffc9e12d5fc964219e);
+            
+    
+            var circle_marker_cd069692799d234f0969acf5a19afb69 = L.circleMarker(
+                [-33.5979201, -70.5701469],
+                {"bubblingMouseEvents": true, "color": "#3498db", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3498db", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var marker_bf952aef0a7d46606a2e38f8e2e16c17 = L.marker(
+                [-33.5979201, -70.5701469],
+                {
+}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var div_icon_c162dc729846d557b28141c2ee4f3846 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#3498db;color:white;border-radius:12px;padding:2px 6px;font-size:11px;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25);\u0027\u003eT\u003c/div\u003e",
+  "iconSize": [22, 22],
+  "iconAnchor": [11, 11],
+  "className": "empty",
+});
+        
+    
+            marker_bf952aef0a7d46606a2e38f8e2e16c17.bindTooltip(
+                `<div>
+                     LOS ÑONQUES 2667                         | Comuna: PUENTE ALTO    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_bf952aef0a7d46606a2e38f8e2e16c17.setIcon(div_icon_c162dc729846d557b28141c2ee4f3846);
+            
+    
+            var circle_marker_14fb8a440dbba36f78a2692e2343b5e7 = L.circleMarker(
+                [-33.4835613, -70.6480746],
+                {"bubblingMouseEvents": true, "color": "#3498db", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3498db", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var marker_72bb85833cd263b7686a8d1a244168f7 = L.marker(
+                [-33.4835613, -70.6480746],
+                {
+}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var div_icon_93ab49f420b36310465238fba799960c = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#3498db;color:white;border-radius:12px;padding:2px 6px;font-size:11px;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25);\u0027\u003eT\u003c/div\u003e",
+  "iconSize": [22, 22],
+  "iconAnchor": [11, 11],
+  "className": "empty",
+});
+        
+    
+            marker_72bb85833cd263b7686a8d1a244168f7.bindTooltip(
+                `<div>
+                     Alvarez de Toledo 1020 | Comuna: SAN MIGUEL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_72bb85833cd263b7686a8d1a244168f7.setIcon(div_icon_93ab49f420b36310465238fba799960c);
+            
+    
+            var circle_marker_a0603babe650767bac40735de6c5d634 = L.circleMarker(
+                [-33.5134674, -70.6720199],
+                {"bubblingMouseEvents": true, "color": "#3498db", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3498db", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var marker_0b279e302847d04a151626f1e35f0423 = L.marker(
+                [-33.5134674, -70.6720199],
+                {
+}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var div_icon_97dc5a453fd831cc30ee6a64f69c0000 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#3498db;color:white;border-radius:12px;padding:2px 6px;font-size:11px;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25);\u0027\u003eT\u003c/div\u003e",
+  "iconSize": [22, 22],
+  "iconAnchor": [11, 11],
+  "className": "empty",
+});
+        
+    
+            marker_0b279e302847d04a151626f1e35f0423.bindTooltip(
+                `<div>
+                     ENRIQUE MATTE 1711 | Comuna: PEDRO AGUIRRE CERDA
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0b279e302847d04a151626f1e35f0423.setIcon(div_icon_97dc5a453fd831cc30ee6a64f69c0000);
+            
+    
+            var circle_marker_1931ee836ba9caf60dae77cc43ba2aa2 = L.circleMarker(
+                [-33.4735394, -70.5484879],
+                {"bubblingMouseEvents": true, "color": "#3498db", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3498db", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var marker_fcb4177d505d9a6f4ced59ee13ee8114 = L.marker(
+                [-33.4735394, -70.5484879],
+                {
+}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var div_icon_9f572d9e3cc61598effbdf02fe81f9c2 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#3498db;color:white;border-radius:12px;padding:2px 6px;font-size:11px;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25);\u0027\u003eT\u003c/div\u003e",
+  "iconSize": [22, 22],
+  "iconAnchor": [11, 11],
+  "className": "empty",
+});
+        
+    
+            marker_fcb4177d505d9a6f4ced59ee13ee8114.bindTooltip(
+                `<div>
+                     CUMANA 6541 | Comuna: PEÑALOLEN
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fcb4177d505d9a6f4ced59ee13ee8114.setIcon(div_icon_9f572d9e3cc61598effbdf02fe81f9c2);
+            
+    
+            var circle_marker_3e14611450fe04e3b86177f5aeef7628 = L.circleMarker(
+                [-33.5786311, -70.6766479],
+                {"bubblingMouseEvents": true, "color": "#3498db", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3498db", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var marker_2cd2a29da035d263066d5088e0013f79 = L.marker(
+                [-33.5786311, -70.6766479],
+                {
+}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var div_icon_58510d0940243dfebdfe57611f04cdf1 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#3498db;color:white;border-radius:12px;padding:2px 6px;font-size:11px;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25);\u0027\u003eT\u003c/div\u003e",
+  "iconSize": [22, 22],
+  "iconAnchor": [11, 11],
+  "className": "empty",
+});
+        
+    
+            marker_2cd2a29da035d263066d5088e0013f79.bindTooltip(
+                `<div>
+                     Alejandro Guzman 1034 | Comuna: EL BOSQUE
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2cd2a29da035d263066d5088e0013f79.setIcon(div_icon_58510d0940243dfebdfe57611f04cdf1);
+            
+    
+            var circle_marker_7f5c4d383b89ea779956e56ce7e69134 = L.circleMarker(
+                [-33.5856711, -70.6702434],
+                {"bubblingMouseEvents": true, "color": "#3498db", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3498db", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var marker_c5ac17ec5bc696c44a9878c96b516e48 = L.marker(
+                [-33.5856711, -70.6702434],
+                {
+}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var div_icon_4c6f2f60cc6a9bec0a20d2a9b9c9cec0 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#3498db;color:white;border-radius:12px;padding:2px 6px;font-size:11px;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25);\u0027\u003eT\u003c/div\u003e",
+  "iconSize": [22, 22],
+  "iconAnchor": [11, 11],
+  "className": "empty",
+});
+        
+    
+            marker_c5ac17ec5bc696c44a9878c96b516e48.bindTooltip(
+                `<div>
+                     LOS RETAMOS 11263 | Comuna: EL BOSQUE
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c5ac17ec5bc696c44a9878c96b516e48.setIcon(div_icon_4c6f2f60cc6a9bec0a20d2a9b9c9cec0);
+            
+    
+            var circle_marker_1f9aa160e39723c1ecdbd2484e3c43fd = L.circleMarker(
+                [-33.5996058, -70.7029672],
+                {"bubblingMouseEvents": true, "color": "#3498db", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3498db", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var marker_3f15c2033946d2b3c4abcfdefa5bf840 = L.marker(
+                [-33.5996058, -70.7029672],
+                {
+}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var div_icon_c6298b910411a03a3c3937f8f0920785 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#3498db;color:white;border-radius:12px;padding:2px 6px;font-size:11px;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25);\u0027\u003eT\u003c/div\u003e",
+  "iconSize": [22, 22],
+  "iconAnchor": [11, 11],
+  "className": "empty",
+});
+        
+    
+            marker_3f15c2033946d2b3c4abcfdefa5bf840.bindTooltip(
+                `<div>
+                     CERRO LA CRUZ 14614 | Comuna: SAN BERNARDO
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3f15c2033946d2b3c4abcfdefa5bf840.setIcon(div_icon_c6298b910411a03a3c3937f8f0920785);
+            
+    
+            var circle_marker_9ee61b997ae64aa531fa9a15a2cbf348 = L.circleMarker(
+                [-33.5857597, -70.5519846],
+                {"bubblingMouseEvents": true, "color": "#3498db", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3498db", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var marker_3442e983e0f309c27d3fd86a9a1bac1a = L.marker(
+                [-33.5857597, -70.5519846],
+                {
+}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var div_icon_fe3ccacb8860e275efadd5256f32e89b = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#3498db;color:white;border-radius:12px;padding:2px 6px;font-size:11px;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25);\u0027\u003eT\u003c/div\u003e",
+  "iconSize": [22, 22],
+  "iconAnchor": [11, 11],
+  "className": "empty",
+});
+        
+    
+            marker_3442e983e0f309c27d3fd86a9a1bac1a.bindTooltip(
+                `<div>
+                     WEBER 2482                         | Comuna: PUENTE ALTO    
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3442e983e0f309c27d3fd86a9a1bac1a.setIcon(div_icon_fe3ccacb8860e275efadd5256f32e89b);
+            
+    
+            var circle_marker_798aa9422c914c3627d23f14cc8e3e34 = L.circleMarker(
+                [-33.6300481, -70.6033379],
+                {"bubblingMouseEvents": true, "color": "#3498db", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3498db", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var marker_b79f541736dca27e6e4a097ee025ce02 = L.marker(
+                [-33.6300481, -70.6033379],
+                {
+}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var div_icon_1e6f764d80991345c6819848d423d8c6 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#3498db;color:white;border-radius:12px;padding:2px 6px;font-size:11px;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25);\u0027\u003eT\u003c/div\u003e",
+  "iconSize": [22, 22],
+  "iconAnchor": [11, 11],
+  "className": "empty",
+});
+        
+    
+            marker_b79f541736dca27e6e4a097ee025ce02.bindTooltip(
+                `<div>
+                     AV LA SERENA 10616                       | Comuna: LA PINTANA     
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b79f541736dca27e6e4a097ee025ce02.setIcon(div_icon_1e6f764d80991345c6819848d423d8c6);
+            
+    
+            var circle_marker_c4787ab5ef1fca6ca953a54f40a49667 = L.circleMarker(
+                [-33.4908034, -70.5367683],
+                {"bubblingMouseEvents": true, "color": "#3498db", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3498db", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var marker_dad9f1e2700a5e9d4554c63f8a4b3217 = L.marker(
+                [-33.4908034, -70.5367683],
+                {
+}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var div_icon_5156683c34277aba445ad85f0a3068ef = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#3498db;color:white;border-radius:12px;padding:2px 6px;font-size:11px;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25);\u0027\u003eT\u003c/div\u003e",
+  "iconSize": [22, 22],
+  "iconAnchor": [11, 11],
+  "className": "empty",
+});
+        
+    
+            marker_dad9f1e2700a5e9d4554c63f8a4b3217.bindTooltip(
+                `<div>
+                     La candelaria 2199 | Comuna: PEÑALOLEN
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_dad9f1e2700a5e9d4554c63f8a4b3217.setIcon(div_icon_5156683c34277aba445ad85f0a3068ef);
+            
+    
+            var circle_marker_db3b6b98792ea9b3585252cfd3d2978a = L.circleMarker(
+                [-33.5977926, -70.6710486],
+                {"bubblingMouseEvents": true, "color": "#3498db", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3498db", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var marker_f053445178c7cf770dbe61b7f3b2b4b9 = L.marker(
+                [-33.5977926, -70.6710486],
+                {
+}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var div_icon_a01687ef31c1e932342ae211247e50f6 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#3498db;color:white;border-radius:12px;padding:2px 6px;font-size:11px;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25);\u0027\u003eT\u003c/div\u003e",
+  "iconSize": [22, 22],
+  "iconAnchor": [11, 11],
+  "className": "empty",
+});
+        
+    
+            marker_f053445178c7cf770dbe61b7f3b2b4b9.bindTooltip(
+                `<div>
+                     Pasaje San lucio1  1852 | Comuna: EL BOSQUE
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f053445178c7cf770dbe61b7f3b2b4b9.setIcon(div_icon_a01687ef31c1e932342ae211247e50f6);
+            
+    
+            var circle_marker_4cbb047378bad557d8ba13be67e9a248 = L.circleMarker(
+                [-33.3643734, -70.6719818],
+                {"bubblingMouseEvents": true, "color": "#3498db", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3498db", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var marker_6d49fa36425b1fa64dba915b0760db65 = L.marker(
+                [-33.3643734, -70.6719818],
+                {
+}
+            ).addTo(marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98);
+        
+    
+            var div_icon_b873ef7d89b5797c59f23ac199416e69 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#3498db;color:white;border-radius:12px;padding:2px 6px;font-size:11px;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25);\u0027\u003eT\u003c/div\u003e",
+  "iconSize": [22, 22],
+  "iconAnchor": [11, 11],
+  "className": "empty",
+});
+        
+    
+            marker_6d49fa36425b1fa64dba915b0760db65.bindTooltip(
+                `<div>
+                     Pedro Fontova 4448 | Comuna: CONCHALI
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6d49fa36425b1fa64dba915b0760db65.setIcon(div_icon_b873ef7d89b5797c59f23ac199416e69);
+            
+    
+            marker_cluster_b8c9e4ccf950f52df7b0cb2953eadb98.addTo(feature_group_1703e7ac92389b72248ad8ecf90ad2e7);
+        
+    
+            feature_group_1703e7ac92389b72248ad8ecf90ad2e7.addTo(map_38fc5ae4a91be535965687d258e3fca9);
+        
+    
+            var feature_group_4b2157457489cdcaf5348d226e9a3e92 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_cluster_e15c8f0967792cc80029bcac6a008f64 = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_ab81d454922195bd602118eba63385f1 = L.circleMarker(
+                [-33.4262968, -70.59125],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e15c8f0967792cc80029bcac6a008f64);
+        
+    
+            var marker_6a191a4d07f2a4b5f3ceef98abc4c54e = L.marker(
+                [-33.4262968, -70.59125],
+                {
+}
+            ).addTo(marker_cluster_e15c8f0967792cc80029bcac6a008f64);
+        
+    
+            var div_icon_554f01c919b79fe80f5dfc8ec57aa705 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#e74c3c;color:white;border-radius:50%;width:24px;height:24px;display:flex;align-items:center;justify-content:center;font-weight:bold;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25);\u0027\u003eM\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+            marker_6a191a4d07f2a4b5f3ceef98abc4c54e.bindTooltip(
+                `<div>
+                     Estación CRISTOBAL COLON | Línea: Linea 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6a191a4d07f2a4b5f3ceef98abc4c54e.setIcon(div_icon_554f01c919b79fe80f5dfc8ec57aa705);
+            
+    
+            var circle_marker_71ede2e0113623e01a2df02eaf9aab77 = L.circleMarker(
+                [-33.5693531, -70.583797],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e15c8f0967792cc80029bcac6a008f64);
+        
+    
+            var marker_8ca8b98374b9e6c58c77987187b89f74 = L.marker(
+                [-33.5693531, -70.583797],
+                {
+}
+            ).addTo(marker_cluster_e15c8f0967792cc80029bcac6a008f64);
+        
+    
+            var div_icon_72450bf74b7e9cdd908705d651616b77 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#e74c3c;color:white;border-radius:50%;width:24px;height:24px;display:flex;align-items:center;justify-content:center;font-weight:bold;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25);\u0027\u003eM\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+            marker_8ca8b98374b9e6c58c77987187b89f74.bindTooltip(
+                `<div>
+                     Estación ELISA CORREA | Línea: Linea 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8ca8b98374b9e6c58c77987187b89f74.setIcon(div_icon_72450bf74b7e9cdd908705d651616b77);
+            
+    
+            var circle_marker_1ba953a496d8a53d45d01c94a8bbb452 = L.circleMarker(
+                [-33.4276707, -70.5845242],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e15c8f0967792cc80029bcac6a008f64);
+        
+    
+            var marker_e7380b4de2a752ac51b2b5832647342f = L.marker(
+                [-33.4276707, -70.5845242],
+                {
+}
+            ).addTo(marker_cluster_e15c8f0967792cc80029bcac6a008f64);
+        
+    
+            var div_icon_f7c424515aff48184576c008ad4d7579 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#e74c3c;color:white;border-radius:50%;width:24px;height:24px;display:flex;align-items:center;justify-content:center;font-weight:bold;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25);\u0027\u003eM\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+            marker_e7380b4de2a752ac51b2b5832647342f.bindTooltip(
+                `<div>
+                     Estación FRANCISCO BILBAO | Línea: Linea 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e7380b4de2a752ac51b2b5832647342f.setIcon(div_icon_f7c424515aff48184576c008ad4d7579);
+            
+    
+            var circle_marker_f9e76eb49958388c3b79a091a47fb43d = L.circleMarker(
+                [-33.4589252, -70.578052],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e15c8f0967792cc80029bcac6a008f64);
+        
+    
+            var marker_56b12ca8ee024884ae5cf1c5849e22db = L.marker(
+                [-33.4589252, -70.578052],
+                {
+}
+            ).addTo(marker_cluster_e15c8f0967792cc80029bcac6a008f64);
+        
+    
+            var div_icon_94526689a0587816ececa731d6ba9e4a = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#e74c3c;color:white;border-radius:50%;width:24px;height:24px;display:flex;align-items:center;justify-content:center;font-weight:bold;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25);\u0027\u003eM\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+            marker_56b12ca8ee024884ae5cf1c5849e22db.bindTooltip(
+                `<div>
+                     Estación GRECIA | Línea: Linea 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_56b12ca8ee024884ae5cf1c5849e22db.setIcon(div_icon_94526689a0587816ececa731d6ba9e4a);
+            
+    
+            var circle_marker_d20785cc40eb2c023ea37e1ad22b01d4 = L.circleMarker(
+                [-33.5953051, -70.5833481],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e15c8f0967792cc80029bcac6a008f64);
+        
+    
+            var marker_18f4891826829fc7bbc75eb52a26bd75 = L.marker(
+                [-33.5953051, -70.5833481],
+                {
+}
+            ).addTo(marker_cluster_e15c8f0967792cc80029bcac6a008f64);
+        
+    
+            var div_icon_9170de89a7b79c7f71674f021665b527 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#e74c3c;color:white;border-radius:50%;width:24px;height:24px;display:flex;align-items:center;justify-content:center;font-weight:bold;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25);\u0027\u003eM\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+            marker_18f4891826829fc7bbc75eb52a26bd75.bindTooltip(
+                `<div>
+                     Estación HOSPITAL SOTERO DEL RÍO  | Línea: Linea 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_18f4891826829fc7bbc75eb52a26bd75.setIcon(div_icon_9170de89a7b79c7f71674f021665b527);
+            
+    
+            var circle_marker_fd661d5d4a6a161a57981040e76111aa = L.circleMarker(
+                [-33.53457, -70.666993],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e15c8f0967792cc80029bcac6a008f64);
+        
+    
+            var marker_5e28b3e151956366c9149e2af5cc74af = L.marker(
+                [-33.53457, -70.666993],
+                {
+}
+            ).addTo(marker_cluster_e15c8f0967792cc80029bcac6a008f64);
+        
+    
+            var div_icon_856ddb7bb6abba04795aa8df898075e8 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#e74c3c;color:white;border-radius:50%;width:24px;height:24px;display:flex;align-items:center;justify-content:center;font-weight:bold;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25);\u0027\u003eM\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+            marker_5e28b3e151956366c9149e2af5cc74af.bindTooltip(
+                `<div>
+                     Estación LA CISTERNA | Línea: Linea 4A
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5e28b3e151956366c9149e2af5cc74af.setIcon(div_icon_856ddb7bb6abba04795aa8df898075e8);
+            
+    
+            var circle_marker_2149d6bdd332161dd9b5415e86464065 = L.circleMarker(
+                [-33.5849925, -70.5827727],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e15c8f0967792cc80029bcac6a008f64);
+        
+    
+            var marker_7c22500dc4085cd76e5f6d2a6a0e82d1 = L.marker(
+                [-33.5849925, -70.5827727],
+                {
+}
+            ).addTo(marker_cluster_e15c8f0967792cc80029bcac6a008f64);
+        
+    
+            var div_icon_ddebc9d280845706ad44cc9dfe0f9213 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#e74c3c;color:white;border-radius:50%;width:24px;height:24px;display:flex;align-items:center;justify-content:center;font-weight:bold;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25);\u0027\u003eM\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+            marker_7c22500dc4085cd76e5f6d2a6a0e82d1.bindTooltip(
+                `<div>
+                     Estación LAS MERCEDES  | Línea: Linea 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7c22500dc4085cd76e5f6d2a6a0e82d1.setIcon(div_icon_ddebc9d280845706ad44cc9dfe0f9213);
+            
+    
+            var circle_marker_bcafad5923e7af7483ab0ca3a84352c3 = L.circleMarker(
+                [-33.4748107, -70.5789642],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e15c8f0967792cc80029bcac6a008f64);
+        
+    
+            var marker_5899df1d7f62156d34fd4ca60c90da8f = L.marker(
+                [-33.4748107, -70.5789642],
+                {
+}
+            ).addTo(marker_cluster_e15c8f0967792cc80029bcac6a008f64);
+        
+    
+            var div_icon_8fbd2dcd72cffb70d517325a622b78e1 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#e74c3c;color:white;border-radius:50%;width:24px;height:24px;display:flex;align-items:center;justify-content:center;font-weight:bold;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25);\u0027\u003eM\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+            marker_5899df1d7f62156d34fd4ca60c90da8f.bindTooltip(
+                `<div>
+                     Estación LAS TORRES | Línea: Linea 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5899df1d7f62156d34fd4ca60c90da8f.setIcon(div_icon_8fbd2dcd72cffb70d517325a622b78e1);
+            
+    
+            var circle_marker_004ad54739eb1556f4dbfa6bb6159c9c = L.circleMarker(
+                [-33.4397354, -70.5789856],
+                {"bubblingMouseEvents": true, "color": "#e74c3c", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e74c3c", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(marker_cluster_e15c8f0967792cc80029bcac6a008f64);
+        
+    
+            var marker_138018781e44dca2e69c784011e7e2bd = L.marker(
+                [-33.4397354, -70.5789856],
+                {
+}
+            ).addTo(marker_cluster_e15c8f0967792cc80029bcac6a008f64);
+        
+    
+            var div_icon_6ae9c6403b40c15b282dce4456c96a64 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background:#e74c3c;color:white;border-radius:50%;width:24px;height:24px;display:flex;align-items:center;justify-content:center;font-weight:bold;border:2px solid white;box-shadow:0 1px 4px rgba(0,0,0,.25);\u0027\u003eM\u003c/div\u003e",
+  "iconSize": [24, 24],
+  "iconAnchor": [12, 12],
+  "className": "empty",
+});
+        
+    
+            marker_138018781e44dca2e69c784011e7e2bd.bindTooltip(
+                `<div>
+                     Estación LOS ORIENTALES | Línea: Linea 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_138018781e44dca2e69c784011e7e2bd.setIcon(div_icon_6ae9c6403b40c15b282dce4456c96a64);
+            
+    
+            marker_cluster_e15c8f0967792cc80029bcac6a008f64.addTo(feature_group_4b2157457489cdcaf5348d226e9a3e92);
+        
+    
+            feature_group_4b2157457489cdcaf5348d226e9a3e92.addTo(map_38fc5ae4a91be535965687d258e3fca9);
+        
+    
+            map_38fc5ae4a91be535965687d258e3fca9.fitBounds(
+                [[-33.643331835000005, -70.711277145], [-33.351089664999996, -70.52845835500001]],
+                {}
+            );
+        
+    
+            var layer_control_65c1958506e6f9f911cb5248fdac7952_layers = {
+                base_layers : {
+                    "cartodbpositron" : tile_layer_a1397f90206a01c549c38225d3f3900b,
+                    "Mapa OSM" : tile_layer_ad352f1f7281193391bd8b74b29178f3,
+                },
+                overlays :  {
+                    "Trabajadores" : feature_group_1703e7ac92389b72248ad8ecf90ad2e7,
+                    "Estaciones" : feature_group_4b2157457489cdcaf5348d226e9a3e92,
+                },
+            };
+            let layer_control_65c1958506e6f9f911cb5248fdac7952 = L.control.layers(
+                layer_control_65c1958506e6f9f911cb5248fdac7952_layers.base_layers,
+                layer_control_65c1958506e6f9f911cb5248fdac7952_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_38fc5ae4a91be535965687d258e3fca9);
+
+        
+    
+            var tile_layer_62d9cf6a173fda888f6aa60f48869b71 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors", "detect_retina": false, "max_native_zoom": 19, "max_zoom": 19, "min_zoom": 0, "no_wrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            );
+            var mini_map_868f0be0722847057d27ac731f7cda7b = new L.Control.MiniMap(
+                tile_layer_62d9cf6a173fda888f6aa60f48869b71,
+                {
+  "position": "bottomright",
+  "width": 150,
+  "height": 150,
+  "collapsedWidth": 25,
+  "collapsedHeight": 25,
+  "zoomLevelOffset": -5,
+  "centerFixed": false,
+  "zoomAnimation": false,
+  "toggleDisplay": true,
+  "autoToggleDisplay": false,
+  "minimized": false,
+}
+            );
+            map_38fc5ae4a91be535965687d258e3fca9.addControl(mini_map_868f0be0722847057d27ac731f7cda7b);
+        
+</script>
+</html>
